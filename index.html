@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OUR WORLD — Historyczna strategia turowa</title>
+  <meta name="description" content="Poprowadź jedną z dziewięciu cywilizacji od pierwszej osady po wyprawę na Księżyc. Zagraj w OUR WORLD solo lub online na Windows.">
+  <meta name="theme-color" content="#080f18">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OUR WORLD">
+  <meta property="og:description" content="Dziewięć cywilizacji. Dziewięć epok. Historyczna strategia turowa na Windows.">
+  <meta property="og:image" content="https://biwman.github.io/assets/terrace.jpg">
+  <link rel="alternate" hreflang="pl" href="https://biwman.github.io/?lang=pl">
+  <link rel="alternate" hreflang="en" href="https://biwman.github.io/?lang=en">
+  <link rel="icon" type="image/png" href="assets/icons/globe.png">
+  <link rel="preload" href="assets/fonts/Cinzel.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/terrace.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.25" ry="9.5"/><path d="M2.5 12h19M4.6 6.4Q12 10 19.4 6.4M4.6 17.6Q12 14 19.4 17.6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2.5V15m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4.1 5 4 2 4v15c3 0 7 .1 10 2 3-1.9 7-2 10-2V4c-3 0-7 .1-10 2v15"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="m9.5 7.5 7.3 4.5-7.3 4.5z"/></symbol>
+    <symbol id="i-windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4.7 10 3.5v8H1zM11.5 3.2 23 1.5v10H11.5zM1 13h9v7.5L1 19.3zM11.5 13H23v9.5l-11.5-1.7z"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15.5 4.5-7.5 7.5 7.5 7.5"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m8.5 4.5 7.5 7.5-7.5 7.5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#start" data-t="skip">Przejdź do treści</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#start"><img src="assets/icons/globe.png" alt="" width="58" height="58">Our World</a>
+      <nav id="navigation" aria-label="Główna" data-label="nav">
+        <a href="#start" aria-current="location" data-t="start">Start</a>
+        <a href="#gallery" data-t="gallery">Galeria</a>
+        <a href="#about" data-t="about">O grze</a>
+        <a href="#eras" data-t="eras">Epoki</a>
+        <a href="#download" data-t="download">Pobierz</a>
+      </nav>
+      <div class="controls">
+        <div class="languages" role="group" aria-label="Język" data-label="language">
+          <svg aria-hidden="true"><use href="#i-globe"/></svg>
+          <button type="button" lang="pl" data-lang="pl" aria-pressed="true" aria-label="Polski">PL</button>
+          <span></span>
+          <button type="button" lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="start" aria-labelledby="title">
+      <img class="vista" src="assets/terrace.webp" width="1672" height="941" alt="" fetchpriority="high">
+      <div class="wrap">
+        <div class="intro">
+          <p class="eyebrow ornament"><span data-t="genre">Historyczna strategia turowa</span></p>
+          <h1 id="title"><img src="assets/our-world.webp" width="1440" height="480" alt="OUR WORLD" fetchpriority="high"></h1>
+          <p class="lead" data-t="lead">Poprowadź swoją cywilizację przez dziewięć&nbsp;epok, od pierwszej osady po wyprawę na&nbsp;Księżyc.</p>
+          <div class="actions">
+            <a class="btn primary" href="#download"><svg aria-hidden="true"><use href="#i-download"/></svg><span data-t="getGame">Pobierz grę</span></a>
+            <a class="btn outline" href="#about" id="explore"><svg aria-hidden="true"><use href="#i-book"/></svg><span data-t="explore">Poznaj grę</span></a>
+            <a class="btn outline" id="movie" target="_blank" rel="noopener noreferrer" hidden><svg aria-hidden="true"><use href="#i-play"/></svg><span data-t="movie">Zobacz film</span></a>
+          </div>
+          <p class="platform"><svg aria-hidden="true"><use href="#i-windows"/></svg>Windows 64-bit <i></i> ZIP <i></i> <span data-size>1,40 GB</span></p>
+        </div>
+      </div>
+    </section>
+    <section id="gallery" aria-labelledby="galleryTitle" class="gallery">
+      <div class="wrap">
+        <h2 class="ornament" id="galleryTitle"><span data-t="screens">Zrzuty z gry</span></h2>
+        <div class="carousel">
+          <button type="button" class="round prev" data-label="prev" aria-label="Poprzedni zrzut"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+          <div class="shots"></div>
+          <button type="button" class="round next" data-label="next" aria-label="Następny zrzut"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+        </div>
+        <div class="dots" role="group" aria-label="Wybór zrzutu" data-label="selectShot"></div>
+        <div class="sr" id="galleryStatus" role="status"></div>
+        <noscript><img src="assets/screens/sparta.webp" alt="Sparta"><img src="assets/screens/rome.webp" alt="Rzym"><img src="assets/screens/greece.webp" alt="Grecja"></noscript>
+      </div>
+    </section>
+    <section id="about" aria-labelledby="aboutTitle" class="about">
+      <div class="wrap">
+        <p class="eyebrow" data-t="about">O grze</p>
+        <h2 id="aboutTitle" data-t="story">Historia w Twoich rękach</h2>
+        <p class="summary" data-t="summary">OUR WORLD to strategia turowa 4X. Wybierz jedną z dziewięciu cywilizacji i znajdź miejsce na pierwsze miasto. Zagraj solo lub zaproś znajomych do rozgrywki online dla 2–7 osób.</p>
+        <div class="features">
+          <div>
+            <img src="assets/icons/cities.webp" alt="" width="98" height="98" loading="lazy">
+            <h3 data-t="settle">Zbuduj imperium</h3>
+            <p data-t="settleCopy">Jako Egipt wykorzystaj żyzne brzegi rzek. Jako Inkowie zamień strome wzgórza w tarasy uprawne. Od położenia miasta zależy, jak wyżywisz jego mieszkańców.</p>
+          </div>
+          <div>
+            <img src="assets/icons/science.webp" alt="" width="98" height="98" loading="lazy">
+            <h3 data-t="invent">Wyznacz kurs badań</h3>
+            <p data-t="inventCopy">Zaczniesz od rolnictwa i górnictwa. Z czasem postawisz obserwatorium, a Kopernik pomoże Ci przyspieszyć wybrane badania.</p>
+          </div>
+          <div>
+            <img src="assets/icons/diplomacy.webp" alt="" width="98" height="98" loading="lazy">
+            <h3 data-t="trade">Handel czy podbój?</h3>
+            <p data-t="tradeCopy">Twoje fabryki potrzebują węgla, a najbliższa kopalnia leży za granicą. Wynegocjujesz dostawy z sąsiadem czy spróbujesz przejąć złoże?</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="eras" id="eras" aria-labelledby="erasTitle">
+      <div class="wrap">
+        <h2 class="ornament" id="erasTitle"><span data-t="through">Przez epoki</span></h2>
+        <div id="timeline" role="group" aria-label="Wybierz epokę" data-label="selectEra"></div>
+        <div class="era-view">
+          <img id="painting" src="assets/eras/neolithic.webp" alt="" width="1320" height="743" loading="lazy">
+          <div class="era-info">
+            <div aria-live="polite" aria-atomic="true">
+              <p class="eyebrow" id="eraCount"></p>
+              <h3 id="eraName">Neolit</h3>
+              <p id="eraDescription">Załóż farmy na żyznych glebach i otwórz pierwsze kopalnie.</p>
+            </div>
+            <div class="era-buttons">
+              <button type="button" class="round prev" data-label="prevEra" aria-label="Poprzednia epoka"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+              <button type="button" class="round next" data-label="nextEra" aria-label="Następna epoka"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="download" id="download" aria-labelledby="downloadTitle">
+      <div class="wrap">
+        <p class="eyebrow ornament"><span>Our World</span></p>
+        <h2 id="downloadTitle" data-t="getGame">Pobierz grę</h2>
+        <p class="platform"><svg aria-hidden="true"><use href="#i-windows"/></svg>Windows 64-bit <i></i> ZIP <i></i> <span data-size>1,40 GB</span></p>
+        <a id="zip" class="btn primary" hidden><svg aria-hidden="true"><use href="#i-download"/></svg><span data-t="getWindows">Pobierz na Windows</span></a>
+        <p id="pending" data-t="pending">Publiczna wersja na Windows jest w przygotowaniu.</p>
+        <div class="instructions" hidden>
+          <p><span data-t="release">Wydanie</span> <time></time></p>
+          <p><span data-t="unzip">Rozpakuj cały plik ZIP i uruchom</span> <bdi>OUR WORLD.exe</bdi><span data-t="run">.</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="#start" class="brand"><img src="assets/icons/globe.png" width="48" height="48" alt="">Our World</a>
+      <small>© 2026 OUR WORLD</small>
+      <a class="up" href="#start"><span data-t="top">Wróć na górę</span><svg aria-hidden="true"><use href="#i-up"/></svg></a>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="caption">
+    <button class="round close" type="button" data-label="close" aria-label="Zamknij"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <figure>
+      <img id="full" alt="">
+      <figcaption>
+        <button class="round prev" type="button" data-label="prev" aria-label="Poprzedni zrzut"><svg aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <div role="status"><span id="caption"></span><small id="position"></small></div>
+        <button class="round next" type="button" data-label="next" aria-label="Następny zrzut"><svg aria-hidden="true"><use href="#i-next"/></svg></button>
+      </figcaption>
+    </figure>
+  </dialog>
+</body>
+</html>
